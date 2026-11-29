@@ -6,6 +6,14 @@ def count_words(text):
     return len(text.split())
 
 
+def average_word_length(text):
+    """Return the mean length of white-space-separated words, or 0.0 for no words."""
+    words = text.split()
+    if not words:
+        return 0.0
+    return sum(len(word) for word in words) / len(words)
+
+
 def count_lines(text):
     """Return the number of non-empty lines in the text."""
     return sum(1 for line in text.splitlines() if line)
