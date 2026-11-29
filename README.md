@@ -42,5 +42,7 @@ Reviewers must compare each new entry with the function and its tests before app
   Letters outside English count. Digits, white space and punctuation do not count.
 - `count_vowels(text)` in `letters.py` returns the number of the letters a, e, i, o and u, in upper or lower case.
   Other letters, such as y or é, do not count.
+- `count_consonants(text)` in `letters.py` returns the count of Python `str.isalpha()` letters except a, e, i, o or u,
+  in either case. It counts y and letters outside English, such as é. Digits, white space and punctuation do not count.
 - `count_sentences(text)` in `sentences.py` returns the number of `.`, `?` and `!` marks. Each mark counts
   separately, so `"..."` counts 3. Text without these marks returns `0`.
