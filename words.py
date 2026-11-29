@@ -4,3 +4,8 @@
 def count_words(text):
     """The number of words in the text. Words are separated by white space."""
     return len(text.split())
+
+
+def longest_word(text):
+    """The longest word of the text, or "" for no words. Words are separated by white space."""
+    return max(text.split(), key=len, default="")
