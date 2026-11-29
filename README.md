@@ -6,5 +6,8 @@ changes here, so that the factory can be tested without a change to a real produ
 - The work branch is `dev`. Each change goes through a pull request and the merge queue.
 - The code is a small Python module, `words.py`, with its tests in `test_words.py`.
 - Run the tests with `python3 -m unittest`.
+- Count the words of a file with `python3 words.py <file>`. The command reads the file as UTF-8 text and prints the
+  number of words. Words are separated by white space: spaces, tabs and line breaks. Without a file name, the command
+  prints how to use it and exits with code 2.
 
 Nothing here is a product. Do not depend on this code.
