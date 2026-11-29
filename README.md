@@ -36,5 +36,7 @@ The same command runs as the `tests` check on each pull request to `dev`.
   Words are separated by white space, and punctuation stays part of a word. It returns `{}` if there are no words.
 - `count_letters(text)` in `letters.py` returns the number of letters, as Python's `str.isalpha()` defines them.
   Letters outside English count. Digits, white space and punctuation do not count.
+- `count_vowels(text)` in `letters.py` returns the number of the letters a, e, i, o and u, in upper or lower case.
+  Other letters, such as y or é, do not count.
 - `count_sentences(text)` in `sentences.py` returns the number of `.`, `?` and `!` marks. Each mark counts
   separately, so `"..."` counts 3. Text without these marks returns `0`.
