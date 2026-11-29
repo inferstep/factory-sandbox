@@ -21,6 +21,18 @@ def shortest_word(text):
     return min(text.split(), key=len, default="")
 
 
+def word_frequencies(text):
+    """How many times the text has each word. Words are separated by white space.
+
+    The keys are the words in lower case, so "One" and "one" count as one word.
+    """
+    frequencies = {}
+    for word in text.split():
+        word = word.lower()
+        frequencies[word] = frequencies.get(word, 0) + 1
+    return frequencies
+
+
 if __name__ == "__main__":
     import sys
 
