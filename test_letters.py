@@ -23,5 +23,25 @@ class CountLetters(unittest.TestCase):
         self.assertIsInstance(letters.count_letters("abc"), int)
 
 
+class CountVowels(unittest.TestCase):
+    def test_counts_the_vowels_in_a_mixed_text(self):
+        self.assertEqual(letters.count_vowels("Hello, World!"), 3)
+
+    def test_upper_case_vowels_are_counted(self):
+        self.assertEqual(letters.count_vowels("AEIOU aeiou"), 10)
+
+    def test_an_empty_text_has_no_vowels(self):
+        self.assertEqual(letters.count_vowels(""), 0)
+
+    def test_a_text_without_vowels_returns_0(self):
+        self.assertEqual(letters.count_vowels("rhythm"), 0)
+
+    def test_y_and_accented_letters_are_not_counted(self):
+        self.assertEqual(letters.count_vowels("yé"), 0)
+
+    def test_the_result_is_an_int(self):
+        self.assertIsInstance(letters.count_vowels("abc"), int)
+
+
 if __name__ == "__main__":
     unittest.main()
