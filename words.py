@@ -6,9 +6,9 @@ def count_words(text):
     return len(text.split())
 
 
-def unique_words(text):
-    """Return the sorted list of different lowercase words, separated by white space."""
-    return sorted(set(text.lower().split()))
+def count_lines(text):
+    """Return the number of non-empty lines in the text."""
+    return sum(1 for line in text.splitlines() if line)
 
 
 def longest_word(text):
@@ -19,3 +19,8 @@ def longest_word(text):
 def shortest_word(text):
     """Return the shortest word in the text. White space separates the words."""
     return min(text.split(), key=len, default="")
+
+
+def unique_words(text):
+    """Return the sorted list of different lowercase words, separated by white space."""
+    return sorted(set(text.lower().split()))
