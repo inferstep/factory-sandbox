@@ -11,6 +11,31 @@ class CountWords(unittest.TestCase):
         self.assertEqual(words.count_words(""), 0)
 
 
+class CountLines(unittest.TestCase):
+    def test_returns_an_integer(self):
+        self.assertIs(type(words.count_lines("one")), int)
+
+    def test_an_empty_text_and_empty_lines_have_no_lines(self):
+        self.assertEqual(words.count_lines(""), 0)
+        self.assertEqual(words.count_lines("\n\n"), 0)
+
+    def test_counts_non_empty_lines(self):
+        self.assertEqual(words.count_lines("one"), 1)
+        self.assertEqual(words.count_lines("one\ntwo"), 2)
+
+    def test_ignores_empty_lines_and_a_final_line_ending(self):
+        self.assertEqual(words.count_lines("\none\n\ntwo\n"), 2)
+
+    def test_spaces_and_tabs_make_lines_non_empty(self):
+        self.assertEqual(words.count_lines(" \n\t\n"), 2)
+
+    def test_counts_lines_with_carriage_return_and_line_feed(self):
+        self.assertEqual(words.count_lines("one\r\n\r\ntwo\r\n"), 2)
+
+    def test_counts_lines_with_carriage_returns(self):
+        self.assertEqual(words.count_lines("one\r\rtwo"), 2)
+
+
 class LongestWord(unittest.TestCase):
     def test_returns_the_longest_word(self):
         self.assertEqual(words.longest_word("a bbb cc"), "bbb")
