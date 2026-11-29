@@ -9,3 +9,8 @@ def count_words(text):
 def longest_word(text):
     """The longest word of the text, or "" for no words. Words are separated by white space."""
     return max(text.split(), key=len, default="")
+
+
+def shortest_word(text):
+    """Return the shortest word in the text. White space separates the words."""
+    return min(text.split(), key=len, default="")
