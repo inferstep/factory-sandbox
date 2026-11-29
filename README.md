@@ -24,6 +24,10 @@ The same command runs as the `tests` check on each pull request to `dev`.
 
 ## Functions
 
+Include an entry for each new public function in the same pull request as its implementation and tests.
+Include that entry in each feature plan's scope and acceptance criteria.
+Reviewers must compare each new entry with the function and its tests before approval.
+
 - `count_words(text)` returns the number of words separated by white space.
 - `longest_word(text)` returns the longest word separated by white space, or `""` if there are no words.
 - `shortest_word(text)` returns the shortest word separated by white space, or `""` if there are no words.
