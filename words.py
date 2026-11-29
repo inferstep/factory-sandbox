@@ -9,3 +9,8 @@ def count_words(text):
 def count_lines(text):
     """Return the number of non-empty lines in the text."""
     return sum(1 for line in text.splitlines() if line)
+
+
+def longest_word(text):
+    """The longest word of the text, or "" for no words. Words are separated by white space."""
+    return max(text.split(), key=len, default="")
