@@ -29,6 +29,11 @@ def shortest_word(text):
     return min(text.split(), key=len, default="")
 
 
+def unique_words(text):
+    """Return the sorted list of different lowercase words, separated by white space."""
+    return sorted(set(text.lower().split()))
+
+
 def word_frequencies(text):
     """How many times the text has each word. Words are separated by white space.
 
