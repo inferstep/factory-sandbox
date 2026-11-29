@@ -6,6 +6,21 @@ def count_words(text):
     return len(text.split())
 
 
+def count_lines(text):
+    """Return the number of non-empty lines in the text."""
+    return sum(1 for line in text.splitlines() if line)
+
+
+def longest_word(text):
+    """The longest word of the text, or "" for no words. Words are separated by white space."""
+    return max(text.split(), key=len, default="")
+
+
+def shortest_word(text):
+    """Return the shortest word in the text. White space separates the words."""
+    return min(text.split(), key=len, default="")
+
+
 if __name__ == "__main__":
     import sys
 

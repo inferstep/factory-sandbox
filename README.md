@@ -11,3 +11,7 @@ changes here, so that the factory can be tested without a change to a real produ
   prints how to use it and exits with code 2.
 
 Nothing here is a product. Do not depend on this code.
+
+## Functions
+
+- `count_words(text)` returns the number of words separated by white space.
