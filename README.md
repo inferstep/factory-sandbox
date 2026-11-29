@@ -8,3 +8,7 @@ changes here, so that the factory can be tested without a change to a real produ
 - Run the tests with `python3 -m unittest`.
 
 Nothing here is a product. Do not depend on this code.
+
+## Functions
+
+- `count_words(text)` returns the number of words separated by white space.
