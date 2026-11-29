@@ -6,6 +6,21 @@ def count_words(text):
     return len(text.split())
 
 
+def count_lines(text):
+    """Return the number of non-empty lines in the text."""
+    return sum(1 for line in text.splitlines() if line)
+
+
+def longest_word(text):
+    """The longest word of the text, or "" for no words. Words are separated by white space."""
+    return max(text.split(), key=len, default="")
+
+
+def shortest_word(text):
+    """Return the shortest word in the text. White space separates the words."""
+    return min(text.split(), key=len, default="")
+
+
 def word_frequencies(text):
     """How many times the text has each word. Words are separated by white space.
 
@@ -16,3 +31,13 @@ def word_frequencies(text):
         word = word.lower()
         frequencies[word] = frequencies.get(word, 0) + 1
     return frequencies
+
+
+if __name__ == "__main__":
+    import sys
+
+    if len(sys.argv) != 2:
+        print("Usage: python3 words.py <file>", file=sys.stderr)
+        sys.exit(2)
+    with open(sys.argv[1], encoding="utf-8") as file:
+        print(count_words(file.read()))
