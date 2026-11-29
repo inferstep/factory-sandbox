@@ -17,3 +17,4 @@ Nothing here is a product. Do not depend on this code.
 - `count_words(text)` returns the number of words separated by white space.
 - `longest_word(text)` returns the longest word separated by white space, or `""` if there are no words.
 - `shortest_word(text)` returns the shortest word separated by white space, or `""` if there are no words.
+- `count_lines(text)` returns the number of non-empty lines. Lines with only spaces or tabs count.
