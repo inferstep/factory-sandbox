@@ -1,0 +1,10 @@
+# Factory sandbox
+
+This repository is a test place for the Gemba factory. Software agents plan, build, review and merge small
+changes here, so that the factory can be tested without a change to a real product.
+
+- The work branch is `dev`. Each change goes through a pull request and the merge queue.
+- The code is a small Python module, `words.py`, with its tests in `test_words.py`.
+- Run the tests with `python3 -m unittest`.
+
+Nothing here is a product. Do not depend on this code.
