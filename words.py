@@ -4,3 +4,8 @@
 def count_words(text):
     """The number of words in the text. Words are separated by white space."""
     return len(text.split())
+
+
+def count_lines(text):
+    """Return the number of non-empty lines in the text."""
+    return sum(1 for line in text.splitlines() if line)
