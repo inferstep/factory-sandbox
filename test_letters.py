@@ -1,0 +1,27 @@
+import unittest
+
+import letters
+
+
+class CountLetters(unittest.TestCase):
+    def test_counts_the_letters(self):
+        self.assertEqual(letters.count_letters("Hello, World!"), 10)
+
+    def test_digits_are_not_counted(self):
+        self.assertEqual(letters.count_letters("abc 123"), 3)
+
+    def test_white_space_and_punctuation_are_not_counted(self):
+        self.assertEqual(letters.count_letters(" \t\n.,!?-123"), 0)
+
+    def test_an_empty_text_has_no_letters(self):
+        self.assertEqual(letters.count_letters(""), 0)
+
+    def test_non_english_letters_are_counted(self):
+        self.assertEqual(letters.count_letters("café"), 4)
+
+    def test_the_result_is_an_int(self):
+        self.assertIsInstance(letters.count_letters("abc"), int)
+
+
+if __name__ == "__main__":
+    unittest.main()
